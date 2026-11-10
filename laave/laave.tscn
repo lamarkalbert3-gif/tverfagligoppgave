@@ -139,65 +139,65 @@ material = ExtResource("5_hvit_kant")
 
 [node name="NedreVenstre" type="CSGBox3D" parent="Tak"]
 use_collision = true
-transform = Transform3D(0.5369, 0.8437, 0, -0.8437, 0.5369, 0, 0, 0, 1, -3.468, 4.9758, 0)
+transform = Transform3D(0.5369, -0.8437, 0, 0.8437, 0.5369, 0, 0, 0, 1, -3.468, 4.9758, 0)
 size = Vector3(3.1177, 0.15, 12.8)
 material = ExtResource("6_gront_tak")
 
 [node name="ForanNedreVenstre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(0.5369, 0.8437, 0, -0.8437, 0.5369, 0, 0, 0, 1, -3.3203, 4.8818, 6.06)
+transform = Transform3D(0.5369, -0.8437, 0, 0.8437, 0.5369, 0, 0, 0, 1, -3.3203, 4.8818, 6.06)
 size = Vector3(3.0177, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="BakNedreVenstre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(0.5369, 0.8437, 0, -0.8437, 0.5369, 0, 0, 0, 1, -3.3203, 4.8818, -6.06)
+transform = Transform3D(0.5369, -0.8437, 0, 0.8437, 0.5369, 0, 0, 0, 1, -3.3203, 4.8818, -6.06)
 size = Vector3(3.0177, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="ØvreVenstre" type="CSGBox3D" parent="Tak"]
 use_collision = true
-transform = Transform3D(0.9558, 0.2941, 0, -0.2941, 0.9558, 0, 0, 0, 1, -1.3507, 6.6629, 0)
+transform = Transform3D(0.9558, -0.2941, 0, 0.2941, 0.9558, 0, 0, 0, 1, -1.3507, 6.6629, 0)
 size = Vector3(2.7803, 0.15, 12.8)
 material = ExtResource("6_gront_tak")
 
 [node name="ForanØvreVenstre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(0.9558, 0.2941, 0, -0.2941, 0.9558, 0, 0, 0, 1, -1.2993, 6.4956, 6.06)
+transform = Transform3D(0.9558, -0.2941, 0, 0.2941, 0.9558, 0, 0, 0, 1, -1.2993, 6.4956, 6.06)
 size = Vector3(2.6803, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="BakØvreVenstre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(0.9558, 0.2941, 0, -0.2941, 0.9558, 0, 0, 0, 1, -1.2993, 6.4956, -6.06)
+transform = Transform3D(0.9558, -0.2941, 0, 0.2941, 0.9558, 0, 0, 0, 1, -1.2993, 6.4956, -6.06)
 size = Vector3(2.6803, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="NedreHøyre" type="CSGBox3D" parent="Tak"]
 use_collision = true
-transform = Transform3D(-0.5369, 0.8437, 0, -0.8437, -0.5369, 0, 0, 0, 1, 3.468, 4.9758, 0)
+transform = Transform3D(-0.5369, -0.8437, 0, 0.8437, -0.5369, 0, 0, 0, 1, 3.468, 4.9758, 0)
 size = Vector3(3.1177, 0.15, 12.8)
 material = ExtResource("6_gront_tak")
 
 [node name="ForanNedreHøyre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(-0.5369, 0.8437, 0, -0.8437, -0.5369, 0, 0, 0, 1, 3.3203, 4.8818, 6.06)
+transform = Transform3D(-0.5369, -0.8437, 0, 0.8437, -0.5369, 0, 0, 0, 1, 3.3203, 4.8818, 6.06)
 size = Vector3(3.0177, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="BakNedreHøyre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(-0.5369, 0.8437, 0, -0.8437, -0.5369, 0, 0, 0, 1, 3.3203, 4.8818, -6.06)
+transform = Transform3D(-0.5369, -0.8437, 0, 0.8437, -0.5369, 0, 0, 0, 1, 3.3203, 4.8818, -6.06)
 size = Vector3(3.0177, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="ØvreHøyre" type="CSGBox3D" parent="Tak"]
 use_collision = true
-transform = Transform3D(-0.9558, 0.2941, 0, -0.2941, -0.9558, 0, 0, 0, 1, 1.3507, 6.6629, 0)
+transform = Transform3D(-0.9558, -0.2941, 0, 0.2941, -0.9558, 0, 0, 0, 1, 1.3507, 6.6629, 0)
 size = Vector3(2.7803, 0.15, 12.8)
 material = ExtResource("6_gront_tak")
 
 [node name="ForanØvreHøyre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(-0.9558, 0.2941, 0, -0.2941, -0.9558, 0, 0, 0, 1, 1.2993, 6.4956, 6.06)
+transform = Transform3D(-0.9558, -0.2941, 0, 0.2941, -0.9558, 0, 0, 0, 1, 1.2993, 6.4956, 6.06)
 size = Vector3(2.6803, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
 [node name="BakØvreHøyre" type="CSGBox3D" parent="HviteKanter/Vindskier"]
-transform = Transform3D(-0.9558, 0.2941, 0, -0.2941, -0.9558, 0, 0, 0, 1, 1.2993, 6.4956, -6.06)
+transform = Transform3D(-0.9558, -0.2941, 0, 0.2941, -0.9558, 0, 0, 0, 1, 1.2993, 6.4956, -6.06)
 size = Vector3(2.6803, 0.28, 0.1)
 material = ExtResource("5_hvit_kant")
 
@@ -211,7 +211,7 @@ material = ExtResource("6_gront_tak")
 [node name="StorDør" type="Node3D" parent="Dører"]
 
 [node name="VenstreHengsel" type="Node3D" parent="Dører/StorDør"]
-transform = Transform3D(-0.6428, 0, 0.766, 0, 1, 0, -0.766, 0, -0.6428, -1.4, 0, 6.09)
+transform = Transform3D(-0.6428, 0, -0.766, 0, 1, 0, 0.766, 0, -0.6428, -1.4, 0, 6.09)
 
 [node name="Plate" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel"]
 use_collision = true
@@ -249,27 +249,27 @@ material = ExtResource("5_hvit_kant")
 [node name="Kryss" type="Node3D" parent="Dører/StorDør/VenstreHengsel"]
 
 [node name="NedreKryss1" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
-transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, 0.7, 0.8225, 0.05)
-size = Vector3(1.7157, 0.112, 0.162)
-material = ExtResource("5_hvit_kant")
-
-[node name="NedreKryss2" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
 transform = Transform3D(0.6343, -0.7731, 0, 0.7731, 0.6343, 0, 0, 0, 1, 0.7, 0.8225, 0.05)
 size = Vector3(1.7157, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
-[node name="ØvreKryss1" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
-transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, 0.7, 2.3275, 0.05)
+[node name="NedreKryss2" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
+transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, 0.7, 0.8225, 0.05)
 size = Vector3(1.7157, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
-[node name="ØvreKryss2" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
+[node name="ØvreKryss1" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
 transform = Transform3D(0.6343, -0.7731, 0, 0.7731, 0.6343, 0, 0, 0, 1, 0.7, 2.3275, 0.05)
 size = Vector3(1.7157, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
+[node name="ØvreKryss2" type="CSGBox3D" parent="Dører/StorDør/VenstreHengsel/Kryss"]
+transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, 0.7, 2.3275, 0.05)
+size = Vector3(1.7157, 0.112, 0.162)
+material = ExtResource("5_hvit_kant")
+
 [node name="HøyreHengsel" type="Node3D" parent="Dører/StorDør"]
-transform = Transform3D(-0.6428, 0, -0.766, 0, 1, 0, 0.766, 0, -0.6428, 1.4, 0, 6.09)
+transform = Transform3D(-0.6428, 0, 0.766, 0, 1, 0, -0.766, 0, -0.6428, 1.4, 0, 6.09)
 
 [node name="Plate" type="CSGBox3D" parent="Dører/StorDør/HøyreHengsel"]
 use_collision = true
@@ -307,29 +307,29 @@ material = ExtResource("5_hvit_kant")
 [node name="Kryss" type="Node3D" parent="Dører/StorDør/HøyreHengsel"]
 
 [node name="NedreKryss1" type="CSGBox3D" parent="Dører/StorDør/HøyreHengsel/Kryss"]
-transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, -0.7, 0.8225, 0.05)
-size = Vector3(1.7157, 0.112, 0.162)
-material = ExtResource("5_hvit_kant")
-
-[node name="NedreKryss2" type="CSGBox3D" parent="Dører/StorDør/HøyreHengsel/Kryss"]
 transform = Transform3D(0.6343, -0.7731, 0, 0.7731, 0.6343, 0, 0, 0, 1, -0.7, 0.8225, 0.05)
 size = Vector3(1.7157, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
+[node name="NedreKryss2" type="CSGBox3D" parent="Dører/StorDør/HøyreHengsel/Kryss"]
+transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, -0.7, 0.8225, 0.05)
+size = Vector3(1.7157, 0.112, 0.162)
+material = ExtResource("5_hvit_kant")
+
 [node name="ØvreKryss1" type="CSGBox3D" parent="Dører/StorDør/HøyreHengsel/Kryss"]
-transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, -0.7, 2.3275, 0.05)
+transform = Transform3D(0.6343, -0.7731, 0, 0.7731, 0.6343, 0, 0, 0, 1, -0.7, 2.3275, 0.05)
 size = Vector3(1.7157, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
 [node name="ØvreKryss2" type="CSGBox3D" parent="Dører/StorDør/HøyreHengsel/Kryss"]
-transform = Transform3D(0.6343, -0.7731, 0, 0.7731, 0.6343, 0, 0, 0, 1, -0.7, 2.3275, 0.05)
+transform = Transform3D(0.6343, 0.7731, 0, -0.7731, 0.6343, 0, 0, 0, 1, -0.7, 2.3275, 0.05)
 size = Vector3(1.7157, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
 [node name="Høyluke" type="Node3D" parent="Dører"]
 
 [node name="VenstreHengsel" type="Node3D" parent="Dører/Høyluke"]
-transform = Transform3D(-0.5, 0, 0.866, 0, 1, 0, -0.866, 0, -0.5, -0.7, 4.3, 6.09)
+transform = Transform3D(-0.5, 0, -0.866, 0, 1, 0, 0.866, 0, -0.5, -0.7, 4.3, 6.09)
 
 [node name="Plate" type="CSGBox3D" parent="Dører/Høyluke/VenstreHengsel"]
 use_collision = true
@@ -362,17 +362,17 @@ material = ExtResource("5_hvit_kant")
 [node name="Kryss" type="Node3D" parent="Dører/Høyluke/VenstreHengsel"]
 
 [node name="Kryss1" type="CSGBox3D" parent="Dører/Høyluke/VenstreHengsel/Kryss"]
-transform = Transform3D(0.3511, 0.9363, 0, -0.9363, 0.3511, 0, 0, 0, 1, 0.35, 0.7, 0.05)
-size = Vector3(1.1462, 0.112, 0.162)
-material = ExtResource("5_hvit_kant")
-
-[node name="Kryss2" type="CSGBox3D" parent="Dører/Høyluke/VenstreHengsel/Kryss"]
 transform = Transform3D(0.3511, -0.9363, 0, 0.9363, 0.3511, 0, 0, 0, 1, 0.35, 0.7, 0.05)
 size = Vector3(1.1462, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
+[node name="Kryss2" type="CSGBox3D" parent="Dører/Høyluke/VenstreHengsel/Kryss"]
+transform = Transform3D(0.3511, 0.9363, 0, -0.9363, 0.3511, 0, 0, 0, 1, 0.35, 0.7, 0.05)
+size = Vector3(1.1462, 0.112, 0.162)
+material = ExtResource("5_hvit_kant")
+
 [node name="HøyreHengsel" type="Node3D" parent="Dører/Høyluke"]
-transform = Transform3D(-0.5, 0, -0.866, 0, 1, 0, 0.866, 0, -0.5, 0.7, 4.3, 6.09)
+transform = Transform3D(-0.5, 0, 0.866, 0, 1, 0, -0.866, 0, -0.5, 0.7, 4.3, 6.09)
 
 [node name="Plate" type="CSGBox3D" parent="Dører/Høyluke/HøyreHengsel"]
 use_collision = true
@@ -405,34 +405,34 @@ material = ExtResource("5_hvit_kant")
 [node name="Kryss" type="Node3D" parent="Dører/Høyluke/HøyreHengsel"]
 
 [node name="Kryss1" type="CSGBox3D" parent="Dører/Høyluke/HøyreHengsel/Kryss"]
-transform = Transform3D(0.3511, 0.9363, 0, -0.9363, 0.3511, 0, 0, 0, 1, -0.35, 0.7, 0.05)
+transform = Transform3D(0.3511, -0.9363, 0, 0.9363, 0.3511, 0, 0, 0, 1, -0.35, 0.7, 0.05)
 size = Vector3(1.1462, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
 [node name="Kryss2" type="CSGBox3D" parent="Dører/Høyluke/HøyreHengsel/Kryss"]
-transform = Transform3D(0.3511, -0.9363, 0, 0.9363, 0.3511, 0, 0, 0, 1, -0.35, 0.7, 0.05)
+transform = Transform3D(0.3511, 0.9363, 0, -0.9363, 0.3511, 0, 0, 0, 1, -0.35, 0.7, 0.05)
 size = Vector3(1.1462, 0.112, 0.162)
 material = ExtResource("5_hvit_kant")
 
 [node name="Vinduer" type="Node3D" parent="."]
 
 [node name="VinduVenstre1" parent="Vinduer" instance=ExtResource("1_vindu")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 2.2, -3.5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 2.2, -3.5)
 
 [node name="VinduVenstre2" parent="Vinduer" instance=ExtResource("1_vindu")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 2.2, 0)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 2.2, 0)
 
 [node name="VinduVenstre3" parent="Vinduer" instance=ExtResource("1_vindu")]
-transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -4, 2.2, 3.5)
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -4, 2.2, 3.5)
 
 [node name="VinduHøyre1" parent="Vinduer" instance=ExtResource("1_vindu")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 4, 2.2, 3.5)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 2.2, 3.5)
 
 [node name="VinduHøyre2" parent="Vinduer" instance=ExtResource("1_vindu")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 4, 2.2, 0)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 2.2, 0)
 
 [node name="VinduHøyre3" parent="Vinduer" instance=ExtResource("1_vindu")]
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 4, 2.2, -3.5)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 4, 2.2, -3.5)
 
 [node name="Inni" type="Node3D" parent="."]
 
@@ -458,7 +458,7 @@ material = ExtResource("3_hoy")
 
 [node name="Høyball4" type="CSGBox3D" parent="Inni/Høyballer"]
 use_collision = true
-transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 2.6, 0.45, -4.2)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2.6, 0.45, -4.2)
 size = Vector3(1, 0.5, 0.6)
 material = ExtResource("3_hoy")
 
