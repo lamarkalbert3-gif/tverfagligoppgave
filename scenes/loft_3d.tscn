@@ -1,0 +1,367 @@
+[gd_scene load_steps=32 format=3 uid="uid://cwiugjcbg5ose"]
+
+[ext_resource type="Texture2D" uid="uid://rn4oxbclyysc" path="res://assets/raw_wooden_floor_01_diff_2k.jpg" id="1_aaiob"]
+[ext_resource type="Texture2D" uid="uid://ch1k7154aaoqm" path="res://assets/raw_wooden_floor_01_nor_gl_2k.jpg" id="2_8i8we"]
+[ext_resource type="Texture2D" uid="uid://bfwjcrgep7v2u" path="res://assets/raw_wooden_floor_01_rough_2k.jpg" id="3_6mxl2"]
+[ext_resource type="Texture2D" uid="uid://nukutm1lsnjt" path="res://assets/wall/brick_wall_09_diff_2k.jpg" id="4_etk1l"]
+[ext_resource type="Texture2D" uid="uid://b17vjg7m71nqu" path="res://assets/wall/brick_wall_09_nor_gl_2k.jpg" id="5_nc1tt"]
+[ext_resource type="Texture2D" uid="uid://bo3vk63eylxd5" path="res://assets/wall/brick_wall_09_rough_2k.jpg" id="6_b1rtw"]
+[ext_resource type="Texture2D" uid="uid://cjheldbqwwq0v" path="res://assets/stolper/wood_table_diff_2k.jpg" id="7_lcyon"]
+[ext_resource type="Texture2D" uid="uid://chrcrcjdjmshv" path="res://assets/tak/hinoki_planks_diff_2k.jpg" id="7_nc1tt"]
+[ext_resource type="Texture2D" uid="uid://bb24alswn2r1q" path="res://assets/tak/hinoki_planks_nor_gl_2k.jpg" id="8_b1rtw"]
+[ext_resource type="Texture2D" uid="uid://d1xrf2ml01c2y" path="res://assets/stolper/wood_table_nor_gl_2k.jpg" id="8_x5s4c"]
+[ext_resource type="Texture2D" uid="uid://cabermecybdxp" path="res://assets/tak/hinoki_planks_rough_2k.jpg" id="9_lcyon"]
+[ext_resource type="Texture2D" uid="uid://dwni1nelolrhj" path="res://assets/stolper/wood_table_rough_2k.jpg" id="9_uqarv"]
+[ext_resource type="Script" uid="uid://dp6imnsohb0de" path="res://scripts/spiller.gd" id="10_8i8we"]
+[ext_resource type="Texture2D" uid="uid://dd14rasutn40p" path="res://assets/2k_stars_milky_way.jpg" id="14_b1rtw"]
+[ext_resource type="PackedScene" uid="uid://dnmtp0hwe2dol" path="res://assets/Flashlight by Bruno Oliveira - 8t1DZLLvofk.glb" id="14_uqarv"]
+[ext_resource type="PackedScene" uid="uid://dc61dqocl6p8h" path="res://assets/GLTF format/bedSingle.glb" id="15_lcyon"]
+[ext_resource type="PackedScene" uid="uid://cnol45opdt4c6" path="res://assets/GLTF format/tableCoffeeSquare.glb" id="16_x5s4c"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_si71i"]
+albedo_texture = ExtResource("1_aaiob")
+roughness_texture = ExtResource("3_6mxl2")
+normal_enabled = true
+normal_texture = ExtResource("2_8i8we")
+uv1_scale = Vector3(3.605, 3.605, 3.605)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8i8we"]
+albedo_texture = ExtResource("7_lcyon")
+roughness_texture = ExtResource("9_uqarv")
+normal_enabled = true
+normal_texture = ExtResource("8_x5s4c")
+uv1_scale = Vector3(2.605, 2.605, 2.605)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x5s4c"]
+albedo_texture = ExtResource("7_nc1tt")
+roughness_texture = ExtResource("9_lcyon")
+normal_enabled = true
+normal_texture = ExtResource("8_b1rtw")
+uv1_scale = Vector3(3.01, 3.01, 3.01)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nc1tt"]
+albedo_texture = ExtResource("7_lcyon")
+roughness_texture = ExtResource("9_uqarv")
+normal_enabled = true
+normal_texture = ExtResource("8_x5s4c")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ros2"]
+albedo_texture = ExtResource("4_etk1l")
+roughness_texture = ExtResource("6_b1rtw")
+normal_enabled = true
+normal_texture = ExtResource("5_nc1tt")
+uv1_scale = Vector3(1.3, 1.3, 1.3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kh2js"]
+albedo_texture = ExtResource("7_lcyon")
+roughness_texture = ExtResource("9_uqarv")
+normal_enabled = true
+normal_scale = 6.85
+normal_texture = ExtResource("8_x5s4c")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mxl2"]
+albedo_texture = ExtResource("7_lcyon")
+roughness_texture = ExtResource("9_uqarv")
+normal_enabled = true
+normal_texture = ExtResource("8_x5s4c")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_etk1l"]
+height = 1.8750001
+
+[sub_resource type="GDScript" id="GDScript_nc1tt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1rtw"]
+albedo_color = Color(0.99607843, 1, 0.7882353, 1)
+emission_enabled = true
+emission = Color(0.99215686, 1, 0.827451, 1)
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_b1rtw"]
+panorama = ExtResource("14_b1rtw")
+
+[sub_resource type="Sky" id="Sky_lcyon"]
+sky_material = SubResource("PanoramaSkyMaterial_b1rtw")
+
+[sub_resource type="Environment" id="Environment_x5s4c"]
+background_mode = 2
+sky = SubResource("Sky_lcyon")
+ambient_light_source = 2
+ambient_light_color = Color(0.22745098, 0.2901961, 0.41568628, 1)
+ambient_light_energy = 0.52
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x5s4c"]
+size = Vector3(0.5565918, 0.52058107, 1.1025391)
+
+[node name="loft3D" type="Node3D"]
+
+[node name="loft_grunnlag" type="Node3D" parent="."]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.75, -0.3, -0.3)
+use_collision = true
+size = Vector3(11.5, 1, 17.2)
+material = SubResource("StandardMaterial3D_si71i")
+
+[node name="wall" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6358333, 1.161646, -5.471189)
+use_collision = true
+size = Vector3(16.9, 4.1, 1)
+material = SubResource("StandardMaterial3D_8i8we")
+
+[node name="wall2" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9865909, 1.2119788, 5.1693068)
+use_collision = true
+size = Vector3(15.98, 4, 1)
+material = SubResource("StandardMaterial3D_8i8we")
+
+[node name="wall4" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3, 2.7900002, 0.19999957)
+use_collision = true
+size = Vector3(1, 9.8, 10.8)
+material = SubResource("StandardMaterial3D_8i8we")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="loft_grunnlag/wall4"]
+transform = Transform3D(0.078975484, 0.99620193, 0.03666839, -0.9042522, 0.087072775, -0.41802675, -0.41963205, -0.00014357269, 0.90769434, -0.14981079, 4.596217, -4.0021706)
+operation = 2
+radius = 5.5
+height = 1.9000001
+sides = 3
+
+[node name="ROOF" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(0.9999645, 0.0072661173, -0.0042671654, -0.0035076353, 0.819373, 0.57325006, 0.0076617002, -0.57321477, 0.81936944, -1.3978823, 5.0222173, -2.3171468)
+use_collision = true
+size = Vector3(17.800001, 0.001, 6.5)
+material = SubResource("StandardMaterial3D_x5s4c")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="loft_grunnlag/ROOF"]
+transform = Transform3D(0.9999949, 4.656613e-10, 0, -1.816079e-08, 1, 2.9802322e-08, 4.1909516e-08, 0, 1, -3.7998648, -0.027611256, 0.016214848)
+operation = 2
+size = Vector3(2.7, 1, 2.5)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="loft_grunnlag/ROOF"]
+transform = Transform3D(0.9999896, 1.3969839e-09, 0, -3.632158e-08, 1, 2.9802322e-08, 8.428469e-08, 0, 1, 3.5998926, 0.026158333, -0.015362859)
+operation = 2
+size = Vector3(2.7, 1, 2.5)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(0.99995923, 0.007266211, -0.0042671654, -0.0035076018, 0.819373, 0.57325006, 0.0076617035, -0.57321477, 0.81936944, -5.1978846, 5.021807, -2.3168614)
+size = Vector3(2.8, 0.1, 2.8)
+material = SubResource("StandardMaterial3D_nc1tt")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="loft_grunnlag/CSGBox3D3"]
+transform = Transform3D(1, 2.0023435e-08, -4.1909516e-08, 4.9825758e-08, 1.0000125, 2.503395e-06, 4.0512532e-08, -2.861023e-06, 1.0000052, 0, 0, 0)
+operation = 2
+size = Vector3(2.2, 1, 2.3)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(0.99995923, 0.0072662123, -0.004267166, -0.003507601, 0.8193731, 0.5732502, 0.0076617035, -0.5732149, 0.8193695, 2.2021153, 5.021807, -2.3168614)
+size = Vector3(2.8, 0.1, 2.8)
+material = SubResource("StandardMaterial3D_nc1tt")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="loft_grunnlag/CSGBox3D4"]
+transform = Transform3D(1, 2.0023435e-08, -4.1909516e-08, 4.9825758e-08, 1.0000125, 2.503395e-06, 4.0512532e-08, -2.861023e-06, 1.0000052, 0, 0, 0)
+operation = 2
+size = Vector3(2.2, 1, 2.3)
+
+[node name="ROFF" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(0.9995822, -0.0020367932, -0.02882701, 0.014891425, -0.81857944, 0.5742005, -0.024766693, -0.57438976, -0.8182071, -1.9273311, 5.255948, 2.3365111)
+use_collision = true
+size = Vector3(16.9, 0.7, 7.7000003)
+material = SubResource("StandardMaterial3D_x5s4c")
+
+[node name="wall3" type="CSGBox3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -9.828356, 3.011785, -0.13833864)
+use_collision = true
+size = Vector3(1, 10.3, 8.3)
+material = SubResource("StandardMaterial3D_1ros2")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="loft_grunnlag/wall3"]
+transform = Transform3D(0.07897549, 0.996202, 0.036668397, -0.5732894, 0.07547904, -0.8158691, -0.8155382, 0.043412056, 0.57707304, -0.14981079, -3.803783, -3.7021708)
+operation = 2
+radius = 3.4
+height = 1.9000001
+sides = 3
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1, 3.4312499, -0.17217858)
+use_collision = true
+radius = 0.341
+height = 6.6625
+sides = 28
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 3.3624997, -0.059456013)
+use_collision = true
+radius = 0.341
+height = 6.6625
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(0.023699358, -0.99971914, 0, 0.99971914, 0.023699358, 0, 0, 0, 1, -2.749228, 6.265173, -0.1)
+use_collision = true
+radius = 0.341
+height = 16.7
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4, 2.0015619, 4.381088)
+use_collision = true
+radius = 0.341
+height = 4.015625
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D5" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3999999, 1.4609362, -4.6378245)
+use_collision = true
+radius = 0.341
+height = 3.315625
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D6" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 0.57357645, -0.81915206, 0, 0.81915206, 0.57357645, -1.3999999, 4.668568, -2.4810455)
+use_collision = true
+radius = 0.341
+height = 5.1289063
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D7" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 0.5735764, 0.8191521, 0, -0.8191521, 0.5735764, -1.3999999, 4.768568, 2.0189543)
+use_collision = true
+radius = 0.341
+height = 5.1289063
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D8" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(0.023699358, -0.99971914, 0, 0.99971914, 0.023699358, 0, 0, 0, 1, -2.749228, 3.0651731, 4.3)
+use_collision = true
+radius = 0.341
+height = 16.7
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D9" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(0.023699358, -0.99971914, 0, 0.99971914, 0.023699358, 0, 0, 0, 1, -2.749228, 3.0651731, -4.6)
+use_collision = true
+radius = 0.341
+height = 16.7
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D10" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 0.57357645, -0.81915206, 0, 0.81915206, 0.57357645, 5.5, 4.368568, -2.4810455)
+use_collision = true
+radius = 0.341
+height = 5.1289063
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D11" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 0.57357645, -0.81915206, 0, 0.81915206, 0.57357645, -8.9, 4.73612, -2.384571)
+use_collision = true
+radius = 0.341
+height = 5.3644533
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D12" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 0.5735764, 0.8191521, 0, -0.8191521, 0.5735764, 5.5000005, 4.366864, 2.3070173)
+use_collision = true
+radius = 0.341
+height = 5.8322268
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D13" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 0.5735764, 0.8191521, 0, -0.8191521, 0.5735764, -8.9, 4.768568, 2.0189543)
+use_collision = true
+radius = 0.341
+height = 5.1289063
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D14" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.900001, 2.5093744, 4.381088)
+use_collision = true
+radius = 0.341
+height = 5.03125
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D15" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3999996, 1.5015619, 4.381088)
+use_collision = true
+radius = 0.341
+height = 3.015625
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D16" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4000006, 1.4609362, -4.6378245)
+use_collision = true
+radius = 0.341
+height = 3.315625
+sides = 27
+material = SubResource("StandardMaterial3D_kh2js")
+
+[node name="CSGCylinder3D17" type="CSGCylinder3D" parent="loft_grunnlag"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.4609362, -4.6378245)
+use_collision = true
+radius = 0.341
+height = 3.315625
+sides = 27
+material = SubResource("StandardMaterial3D_6mxl2")
+
+[node name="spiller" type="CharacterBody3D" parent="."]
+script = ExtResource("10_8i8we")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="spiller"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3924999, 0)
+shape = SubResource("CapsuleShape3D_etk1l")
+
+[node name="Camera3D" type="Camera3D" parent="spiller"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.265, 0)
+script = SubResource("GDScript_nc1tt")
+
+[node name="lommelykt" type="SpotLight3D" parent="spiller/Camera3D"]
+transform = Transform3D(0.98499507, 0, 0.17258242, 0, 1, 0, -0.17258242, 0, 0.98499507, 0.66153705, 0, 0.0011309385)
+light_color = Color(1, 0.9490196, 0.8392157, 1)
+light_energy = 3.0
+spot_range = 8.117
+spot_angle = 21.87
+
+[node name="Flashlight by Bruno Oliveira - 8t1DZLLvofk" parent="spiller/Camera3D/lommelykt" instance=ExtResource("14_uqarv")]
+transform = Transform3D(0.047191255, 0, 0.8410077, 0, 0.82037866, 0, -0.52146876, 0, 0.0761085, -0.17017907, -0.17241454, -0.6382257)
+
+[node name="månen" type="CSGSphere3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5000005, 647.4, -587.8)
+flip_faces = true
+radius = 48.119
+rings = 23
+material = SubResource("StandardMaterial3D_b1rtw")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_x5s4c")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -0.53139865, 0.8471219, 0, -0.8471219, -0.53139865, 0, 9.3, -7.6000004)
+light_color = Color(0.62352943, 0.7058824, 1, 1)
+light_energy = 0.8
+shadow_enabled = true
+
+[node name="bedSingle" parent="." instance=ExtResource("15_lcyon")]
+transform = Transform3D(2.2196383e-07, 0, -2.94, 0, 2.94, 0, 2.94, 0, 2.2196383e-07, 2.4, 0.4, -5.3)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="bedSingle"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="bedSingle/StaticBody3D"]
+transform = Transform3D(1, 0, 4.725109e-12, 0, 1, 0, -4.725109e-12, 0, 1, 0.6639091, -0.0016142428, -0.5487309)
+shape = SubResource("BoxShape3D_x5s4c")
+
+[node name="tableCoffeeSquare" parent="." instance=ExtResource("16_x5s4c")]
+transform = Transform3D(2.21603, 0, 0, 0, 2.9782217, 0, 0, 0, 2.4648438, 5.892, 0.204, -1.727)
