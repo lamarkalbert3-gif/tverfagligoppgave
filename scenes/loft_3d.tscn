@@ -1,4 +1,4 @@
-[gd_scene load_steps=32 format=3 uid="uid://cwiugjcbg5ose"]
+[gd_scene load_steps=33 format=3 uid="uid://cwiugjcbg5ose"]
 
 [ext_resource type="Texture2D" uid="uid://rn4oxbclyysc" path="res://assets/raw_wooden_floor_01_diff_2k.jpg" id="1_aaiob"]
 [ext_resource type="Texture2D" uid="uid://ch1k7154aaoqm" path="res://assets/raw_wooden_floor_01_nor_gl_2k.jpg" id="2_8i8we"]
@@ -12,11 +12,13 @@
 [ext_resource type="Texture2D" uid="uid://d1xrf2ml01c2y" path="res://assets/stolper/wood_table_nor_gl_2k.jpg" id="8_x5s4c"]
 [ext_resource type="Texture2D" uid="uid://cabermecybdxp" path="res://assets/tak/hinoki_planks_rough_2k.jpg" id="9_lcyon"]
 [ext_resource type="Texture2D" uid="uid://dwni1nelolrhj" path="res://assets/stolper/wood_table_rough_2k.jpg" id="9_uqarv"]
-[ext_resource type="Script" uid="uid://dp6imnsohb0de" path="res://scripts/spiller.gd" id="10_8i8we"]
 [ext_resource type="Texture2D" uid="uid://dd14rasutn40p" path="res://assets/2k_stars_milky_way.jpg" id="14_b1rtw"]
-[ext_resource type="PackedScene" uid="uid://dnmtp0hwe2dol" path="res://assets/Flashlight by Bruno Oliveira - 8t1DZLLvofk.glb" id="14_uqarv"]
 [ext_resource type="PackedScene" uid="uid://dc61dqocl6p8h" path="res://assets/GLTF format/bedSingle.glb" id="15_lcyon"]
 [ext_resource type="PackedScene" uid="uid://cnol45opdt4c6" path="res://assets/GLTF format/tableCoffeeSquare.glb" id="16_x5s4c"]
+[ext_resource type="PackedScene" uid="uid://nkwhu01djr6o" path="res://assets/GLTF format/rugRound.glb" id="18_si71i"]
+[ext_resource type="PackedScene" uid="uid://cna4ye4utxh3f" path="res://assets/GLTF format/wallDoorway.glb" id="19_1ros2"]
+[ext_resource type="PackedScene" uid="uid://bxmhp5e78wusl" path="res://scenes/player.tscn" id="19_kh2js"]
+[ext_resource type="PackedScene" uid="uid://wbqe70316b2b" path="res://scenes/letter.tscn" id="20_kh2js"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_si71i"]
 albedo_texture = ExtResource("1_aaiob")
@@ -65,11 +67,6 @@ roughness_texture = ExtResource("9_uqarv")
 normal_enabled = true
 normal_texture = ExtResource("8_x5s4c")
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_etk1l"]
-height = 1.8750001
-
-[sub_resource type="GDScript" id="GDScript_nc1tt"]
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1rtw"]
 albedo_color = Color(0.99607843, 1, 0.7882353, 1)
 emission_enabled = true
@@ -90,6 +87,9 @@ ambient_light_energy = 0.52
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_x5s4c"]
 size = Vector3(0.5565918, 0.52058107, 1.1025391)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ros2"]
+size = Vector3(1, 0.8, 0.4)
 
 [node name="loft3D" type="Node3D"]
 
@@ -317,27 +317,6 @@ height = 3.315625
 sides = 27
 material = SubResource("StandardMaterial3D_6mxl2")
 
-[node name="spiller" type="CharacterBody3D" parent="."]
-script = ExtResource("10_8i8we")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="spiller"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3924999, 0)
-shape = SubResource("CapsuleShape3D_etk1l")
-
-[node name="Camera3D" type="Camera3D" parent="spiller"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.265, 0)
-script = SubResource("GDScript_nc1tt")
-
-[node name="lommelykt" type="SpotLight3D" parent="spiller/Camera3D"]
-transform = Transform3D(0.98499507, 0, 0.17258242, 0, 1, 0, -0.17258242, 0, 0.98499507, 0.66153705, 0, 0.0011309385)
-light_color = Color(1, 0.9490196, 0.8392157, 1)
-light_energy = 3.0
-spot_range = 8.117
-spot_angle = 21.87
-
-[node name="Flashlight by Bruno Oliveira - 8t1DZLLvofk" parent="spiller/Camera3D/lommelykt" instance=ExtResource("14_uqarv")]
-transform = Transform3D(0.047191255, 0, 0.8410077, 0, 0.82037866, 0, -0.52146876, 0, 0.0761085, -0.17017907, -0.17241454, -0.6382257)
-
 [node name="månen" type="CSGSphere3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5000005, 647.4, -587.8)
 flip_faces = true
@@ -365,3 +344,21 @@ shape = SubResource("BoxShape3D_x5s4c")
 
 [node name="tableCoffeeSquare" parent="." instance=ExtResource("16_x5s4c")]
 transform = Transform3D(2.21603, 0, 0, 0, 2.9782217, 0, 0, 0, 2.4648438, 5.892, 0.204, -1.727)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tableCoffeeSquare"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tableCoffeeSquare/StaticBody3D"]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.9999792, 0, 0, 0, 0.9999999, 0, -0.09999998, -0.100000024)
+shape = SubResource("BoxShape3D_1ros2")
+
+[node name="rugRound" parent="." instance=ExtResource("18_si71i")]
+transform = Transform3D(4.104794, 0, 0, 0, 0.8364604, 0, 0, 0, 4.1073723, -2.0757532, 0.19305992, 1.5995767)
+
+[node name="wallDoorway" parent="." instance=ExtResource("19_1ros2")]
+transform = Transform3D(0.036749236, 0, -2.0995493, 0, 2.5140002, 0, 2.4089334, 0, 0.03202946, -9.428356, 0.11281838, 0.66716796)
+
+[node name="Node3D" parent="." instance=ExtResource("20_kh2js")]
+transform = Transform3D(0.25934047, 0, 0.13895759, 0, 0.503, 0, -0.13848655, 0, 0.26022255, 7.223, 1.1, -2.808)
+
+[node name="player" parent="." instance=ExtResource("19_kh2js")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.619, -0.206, -0.753)

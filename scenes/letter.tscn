@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://wbqe70316b2b"]
+
+[ext_resource type="Texture2D" uid="uid://c0r0hpnf777n" path="res://assets/1000_F_291602558_iDdZpDctmNr3AZkeP4PTQ5B3hE5czNDX.jpg" id="1_kg060"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s3w0n"]
+albedo_texture = ExtResource("1_kg060")
+
+[node name="Node3D" type="Node3D"]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1500006, -0.3995, -0.49999997)
+material_override = SubResource("StandardMaterial3D_s3w0n")
+size = Vector3(1.5, 0.001, 1)
