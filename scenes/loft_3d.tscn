@@ -357,8 +357,10 @@ transform = Transform3D(4.104794, 0, 0, 0, 0.8364604, 0, 0, 0, 4.1073723, -2.075
 [node name="wallDoorway" parent="." instance=ExtResource("19_1ros2")]
 transform = Transform3D(0.036749236, 0, -2.0995493, 0, 2.5140002, 0, 2.4089334, 0, 0.03202946, -9.428356, 0.11281838, 0.66716796)
 
-[node name="Node3D" parent="." instance=ExtResource("20_kh2js")]
-transform = Transform3D(0.25934047, 0, 0.13895759, 0, 0.503, 0, -0.13848655, 0, 0.26022255, 7.223, 1.1, -2.808)
-
 [node name="player" parent="." instance=ExtResource("19_kh2js")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.619, -0.206, -0.753)
+
+[node name="letter" parent="." instance=ExtResource("20_kh2js")]
+transform = Transform3D(0.9003871, 0, 0.43508965, 0, 1, 0, -0.43508965, 0, 0.9003871, 5.447842, 0.8982285, -2.0426075)
+collision_layer = 2
+size = Vector3(0.671875, 0.001, 0.40839845)
