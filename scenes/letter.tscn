@@ -5,7 +5,7 @@
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kg060"]
 albedo_texture = ExtResource("1_kg060")
 
-[node name="Node3D" type="CSGBox3D"]
+[node name="Node3D" type="CSGBox3D" groups=["interactable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4995, -0.19999999)
 material_override = SubResource("StandardMaterial3D_kg060")
 use_collision = true

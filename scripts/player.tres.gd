@@ -19,14 +19,14 @@ func _input(event):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
-	if %seecast .is_colliding():
-		var target = %seecast.get_collider()
-		if target.has_method("interact"):
-			%interactText.show()
-			print("you can pick up this item")
-		else:
-			%interactText.hide()
+	var target = null
+	if %seecast.is_colliding():
+		target = %seecast.get_collider()
+
+	if target and target.is_in_group("interactable"):
+		%interactText.show()
+	else:
+		%interactText.hide()
 	
 	if not is_on_floor():
 		velocity += get_gravity() * delta
