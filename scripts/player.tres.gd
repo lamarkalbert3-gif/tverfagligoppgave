@@ -19,12 +19,23 @@ func _input(event):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _physics_process(delta: float) -> void:
+	# Brevet er åpent: E lukker det
+	if %letterPanel.visible:
+		if Input.is_action_just_pressed("interact"):
+			%letterPanel.hide()
+		return
+
 	var target = null
 	if %seecast.is_colliding():
 		target = %seecast.get_collider()
 
 	if target and target.is_in_group("interactable"):
 		%interactText.show()
+		if Input.is_action_just_pressed("interact"):
+			%letterLabel.text = target.letter_text
+			%letterPanel.show()
+			%interactText.hide()
+			target.queue_free()
 	else:
 		%interactText.hide()
 	

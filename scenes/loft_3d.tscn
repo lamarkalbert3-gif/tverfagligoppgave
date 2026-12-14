@@ -364,3 +364,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.619, -0.206, -0.753)
 transform = Transform3D(0.9003871, 0, 0.43508965, 0, 1, 0, -0.43508965, 0, 0.9003871, 5.447842, 0.8982285, -2.0426075)
 collision_layer = 2
 size = Vector3(0.671875, 0.001, 0.40839845)
+letter_text = "JEG ER GAY"

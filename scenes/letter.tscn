@@ -1,6 +1,7 @@
-[gd_scene load_steps=3 format=3 uid="uid://wbqe70316b2b"]
+[gd_scene load_steps=4 format=3 uid="uid://wbqe70316b2b"]
 
 [ext_resource type="Texture2D" uid="uid://c0r0hpnf777n" path="res://assets/1000_F_291602558_iDdZpDctmNr3AZkeP4PTQ5B3hE5czNDX.jpg" id="1_kg060"]
+[ext_resource type="Script" uid="uid://dksuo8l524iiv" path="res://scripts/letter.gd" id="2_s3w0n"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kg060"]
 albedo_texture = ExtResource("1_kg060")
@@ -10,3 +11,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4995, -0.19999999)
 material_override = SubResource("StandardMaterial3D_kg060")
 use_collision = true
 size = Vector3(1, 0.001, 0.6)
+script = ExtResource("2_s3w0n")

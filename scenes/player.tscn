@@ -32,7 +32,7 @@ transform = Transform3D(-0.04351319, 0, 0.8415235, 0, 0.82037866, 0, -0.52178854
 
 [node name="seecast" type="RayCast3D" parent="Camera3D"]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 0.0026628936, -1.0030979, 0, 2.1487973, 0.0012430876, 0, -0.4790764, 0)
+transform = Transform3D(2.991, 0, 0, 0, 0.007965936, -2.9999976, 0, 6.427995, 0.0037177673, 0, 0, 0)
 collision_mask = 2
 collide_with_areas = true
 
