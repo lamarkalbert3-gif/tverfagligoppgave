@@ -1,7 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://bxmhp5e78wusl"]
+[gd_scene load_steps=7 format=3 uid="uid://bxmhp5e78wusl"]
 
 [ext_resource type="Script" uid="uid://bd77cp3vs81ov" path="res://scripts/player.tres.gd" id="1_g2els"]
 [ext_resource type="PackedScene" uid="uid://dnmtp0hwe2dol" path="res://assets/Flashlight by Bruno Oliveira - 8t1DZLLvofk.glb" id="2_qhqgy"]
+[ext_resource type="PackedScene" uid="uid://bm5hi02yx3njd" path="res://scenes/interact.tscn" id="3_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://0klc3n60sho" path="res://assets/1545215.png" id="4_dqkch"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dqkch"]
 height = 1.8750001
@@ -30,28 +32,21 @@ spot_angle = 21.87
 [node name="Flashlight by Bruno Oliveira - 8t1DZLLvofk" parent="Camera3D" instance=ExtResource("2_qhqgy")]
 transform = Transform3D(-0.04351319, 0, 0.8415235, 0, 0.82037866, 0, -0.52178854, 0, -0.070176646, 0.28376496, -0.17241454, -0.59814835)
 
-[node name="seecast" type="RayCast3D" parent="Camera3D"]
-unique_name_in_owner = true
-transform = Transform3D(2.991, 0, 0, 0, 0.007965936, -2.9999976, 0, 6.427995, 0.0037177673, 0, 0, 0)
-collision_mask = 2
-collide_with_areas = true
+[node name="interact" parent="." instance=ExtResource("3_qhqgy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
-
-[node name="BoxContainer" type="BoxContainer" parent="CanvasLayer"]
+[node name="TextureRect" type="TextureRect" parent="."]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+offset_left = -22.0
+offset_top = -21.0
+offset_right = 21.0
+offset_bottom = 23.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="interactText" type="Label" parent="CanvasLayer/BoxContainer"]
-unique_name_in_owner = true
-layout_mode = 2
-text = "Press \"E\" to interact"
+texture = ExtResource("4_dqkch")
+expand_mode = 1
+stretch_mode = 4
